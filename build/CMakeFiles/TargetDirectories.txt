@@ -1,0 +1,3 @@
+C:/Users/Cistian Zano/Desktop/Projects/Dotnet/TinyCinema/VideoPlayer/build/CMakeFiles/TinyPlayer.dir
+C:/Users/Cistian Zano/Desktop/Projects/Dotnet/TinyCinema/VideoPlayer/build/CMakeFiles/edit_cache.dir
+C:/Users/Cistian Zano/Desktop/Projects/Dotnet/TinyCinema/VideoPlayer/build/CMakeFiles/rebuild_cache.dir
